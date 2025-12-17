@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>Dashboard Overview</h1>
+            <nav>
+                <button id="refresh-btn">Refresh Data</button>
+            </nav>
+        </header>
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#reports">Reports</a></li>
+            </ul>
+        </aside>
+        <main class="main-content">
+            <div class="metrics">
+                <div class="metric-card">
+                    <h3>Total Users</h3>
+                    <p id="total-users">1,234</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Revenue</h3>
+                    <p id="revenue">$12,345</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Orders</h3>
+                    <p id="orders">567</p>
+                </div>
+            </div>
+            <div class="charts">
+                <div class="chart-container">
+                    <canvas id="barChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="lineChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

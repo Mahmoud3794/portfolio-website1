@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App Prototype</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="phone-container">
+        <div class="phone">
+            <div class="phone-screen">
+                <div id="home-screen" class="screen active">
+                    <header class="app-header">
+                        <h1>Welcome to MyApp</h1>
+                        <p>Your daily companion</p>
+                    </header>
+                    <div class="content">
+                        <div class="card">
+                            <h2>Dashboard</h2>
+                            <p>View your stats and updates</p>
+                        </div>
+                        <div class="card">
+                            <h2>Notifications</h2>
+                            <p>Stay updated with latest news</p>
+                        </div>
+                        <button class="btn" onclick="navigateTo('menu')">Open Menu</button>
+                    </div>
+                </div>
+                <div id="menu-screen" class="screen">
+                    <header class="app-header">
+                        <button class="back-btn" onclick="navigateTo('home')">← Back</button>
+                        <h1>Menu</h1>
+                    </header>
+                    <div class="content">
+                        <ul class="menu-list">
+                            <li onclick="navigateTo('profile')">Profile</li>
+                            <li>Settings</li>
+                            <li>Help</li>
+                            <li>Logout</li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="profile-screen" class="screen">
+                    <header class="app-header">
+                        <button class="back-btn" onclick="navigateTo('menu')">← Back</button>
+                        <h1>Profile</h1>
+                    </header>
+                    <div class="content">
+                        <div class="profile-info">
+                            <img src="https://via.placeholder.com/100" alt="Profile Picture" class="profile-pic">
+                            <h2>Mahmoud Mostafa</h2>
+                            <p>mahmoudmostafa@example.com</p>
+                        </div>
+                        <button class="btn">Edit Profile</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
